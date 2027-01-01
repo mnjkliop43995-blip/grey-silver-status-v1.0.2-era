@@ -1,12 +1,12 @@
-# 灰银旅记 · 状态栏美化 1.0.5
+# 灰银旅记 · 状态栏美化 1.0.6
 
-[下载在线版 JSON](https://raw.githubusercontent.com/mnjkliop43995-blip/grey-silver-status-v1.0.2-era/main/grey-silver-status-v1.0.5-online.json)　·　[下载离线版 JSON](https://raw.githubusercontent.com/mnjkliop43995-blip/grey-silver-status-v1.0.2-era/main/grey-silver-status-v1.0.5-offline.json)
+[下载在线版 JSON](https://raw.githubusercontent.com/mnjkliop43995-blip/grey-silver-status-v1.0.2-era/main/grey-silver-status-v1.0.6-online.json)　·　[下载离线版 JSON](https://raw.githubusercontent.com/mnjkliop43995-blip/grey-silver-status-v1.0.2-era/main/grey-silver-status-v1.0.6-offline.json)
 
 配套《无职 1.2.5.1》多阶段人设与各地货币版。新版整卡已启用在线状态栏，导入整卡后无需重复导入本页正则。如果单独更新，请在酒馆正则面板停用旧版常规状态栏，在线、离线二选一，保留独立的战斗面板。
 
-- 在玩家资料里点「随身钱袋」展开各地明细。阿斯拉、魔大陆、米里斯共 14 种面额，记住折叠状态。旧档缺少的面额显示为 0，背包里的旧币不会自动转入。
-- 更新多阶段人设选择面板。新增的余额写入与人设加载依赖配套卡内的变量结构及世界书。单独更新正则只会更新显示和控制界面。
-- 在线版固定加载 1.0.5 资源，优先使用 jsDelivr，失败时尝试 GitHub 原始文件。离线版内置详情代码，默认角色图片仍需访问图床。旧版仍指向旧资源，刷新不会自动升级。
+- 随身钱袋采用 D 版紧凑布局，币种之间使用渐淡竖线。点击标题可展开各地明细。阿斯拉、魔大陆、米里斯共 14 种面额，记住折叠状态。旧档缺少的面额显示为 0，背包里的旧币不会自动转入。
+- 沿用多阶段人设选择面板。新增的余额写入与人设加载依赖配套卡内的变量结构及世界书。单独更新正则只会更新显示和控制界面。
+- 在线版固定加载 1.0.6 资源，优先使用 jsDelivr，失败时尝试 GitHub 原始文件。离线版内置详情代码，默认角色图片仍需访问图床。旧版仍指向旧资源，刷新不会自动升级。1.0.5 的下载文件已下架，已装该版本的玩家可直接更换常规状态栏正则。
 
 ## 历史版本 1.0.4
 
